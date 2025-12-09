@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Texas Inn - Classic Diner Experience" />
+    <meta name="author" content="Texas Inn" />
+    <title>Texas Inn - Scrolling Nav</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link href="styles.css" rel="stylesheet">
+    <link href="custom.css" rel="stylesheet">
+
+    <style>
+        /* Slightly smaller menu images */
+        #menus img {
+            max-width: 90%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Section Titles */
+        .section-title {
+            color: #d23b36;
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+
+<!-- Navigation-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="mainNav">
+    <div class="container px-4">
+        <a class="navbar-brand" href="#page-top"><img src="images/logo.png" alt="Texas Inn Logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#catering">Catering</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menus">Menus</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#merch">Merch Store</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                <!-- Goldbelly Link -->
+                <li class="nav-item"><a class="nav-link" href="https://www.goldbelly.com/restaurants/texas-inn" target="_blank">Goldbelly</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <!-- Header-->
+    <header class="bg-primary bg-gradient text-white">
+        <div class="container px-4 text-center">
+            <h1 class="fw-bolder">Welcome to Texas Inn</h1>
+            <p class="lead">Serving up Southern comfort and hometown flavor since 1935.</p>
+
+            <!-- 🔥 UPDATED BUTTON — SAME COLORS / EFFECTS — LINKS TO GOLDBELLY -->
+            <a class="btn btn-lg btn-light" href="https://www.goldbelly.com/restaurants/texas-inn" target="_blank">
+                Order Now!
+            </a>
+        </div>
+    </header>
+
+    <!-- Catering section -->
+    <section id="catering">
+        <div class="container px-4">
+
+            <h2 class="section-title">Catering</h2>
+
+            <div class="row gx-4 align-items-center">
+                <div class="col-lg-6">
+                    <p class="lead"><strong>T-Room Catering</strong><br>
+                    Bring the Texas Inn experience directly to your event! Whether you're hosting 20 or 150 people, our catering service is equipped to satisfy every appetite.</p>
+
+                    <p class="lead">We handle everything: packaged meals, utensils, condiments, and coolers that keep food perfect.</p>
+
+                    <p class="lead"><strong>Please give us 48 hours advance notice. A 50% deposit is required.</strong></p>
+
+                    <!-- ORDER NOW MODAL BUTTON (unchanged) -->
+                    <button id="openModalBtn" class="order-btn mt-3">Order Now</button>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="images/catering.jpg" alt="Texas Inn Catering" class="img-fluid vintage-menu-frame">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menus section -->
+    <section id="menus" class="py-5">
+        <div class="container px-4">
+            <h2 class="section-title">Menus</h2>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6">
+                    <img src="images/texas-inn-menu-1.webp" alt="Texas Inn Menu 1" class="img-fluid">
+                </div>
+                <div class="col-md-6">
+                    <img src="images/texas-inn-menu-2.webp" alt="Texas Inn Menu 2" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- ABOUT SECTION -->
+<section id="about" class="py-5">
+    <div class="container px-4">
+
+        <!-- Section Title -->
+        <h2 class="text-center fw-bold" style="color:#d23b36; font-size:2.6rem; margin-bottom: 2rem;">
+            ABOUT
+        </h2>
+
+        <div class="row g-4 align-items-center">
+
+            <!-- Left: Carousel -->
+            <div class="col-md-6">
+                <div id="aboutCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/carousel.webp" class="d-block w-100 rounded" alt="Texas Inn Carousel 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/carousel3.jpg" class="d-block w-100 rounded" alt="Texas Inn Carousel 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/carousel4.avif" class="d-block w-100 rounded" alt="Texas Inn Carousel 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/carousel5.avif" class="d-block w-100 rounded" alt="Texas Inn Carousel 5">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/carousel2.avif" class="d-block w-100 rounded" alt="Texas Inn Carousel 2">
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: About Text -->
+            <div class="col-md-6">
+                <h3 class="fw-bold mb-3" style="color:#d23b36;">Our Story</h3>
+                <p>
+                    From its humble beginnings as a 10-seat diner known as the Texas Tavern in Lynchburg, Virginia,
+                    the Texas Inn has won numerous awards for our chili and hot dogs, as well as been featured on many TV shows.
+                </p>
+                <p>
+                    Founded in 1935, we are best known for our secret chili recipe, delicious homemade relish, and our
+                    signature sandwich — the Western.
+                </p>
+                <p>
+                    We now have four locations to serve you: 422 Main St. (Downtown Lynchburg), 110 Cornerstone St.
+                    (Lynchburg), & 95 S. Main St. (Downtown Harrisonburg), and 2901 Park Ave in the museum district of
+                    Richmond (aka the devil's triangle).
+                </p>
+                <p>
+                    Founded by Nick Bullington, a Ringling Brothers’ Circus advance man, the Texas Inn has been serving
+                    “1,500 people, 15 at a time,” since The Great Depression. Legend has it that Bullington paid a San
+                    Antonio, Texas chef a whopping $5 for the chili recipe in 1927. We still use that ORIGINAL recipe
+                    for our chili and our delicious golden relish.
+                </p>
+                <p>
+                    Proudly owned by the Saunders family, including two JMU grads. #GoDukes
+                </p>
+                <p>
+                    Thank you for your patronage! Y’all come back!
+                </p>
+
+                <h3 class="fw-bold mt-4 mb-2" style="color:#d23b36;">T-Room Fun Facts</h3>
+                <ul>
+                    <li>We served almost 400,000 Cheesy Westerns in 2023.</li>
+                    <li>We are the nation’s #1 seller of Jesse Jones’ Southern Style Hot Dogs.</li>
+                    <li>We sold more than 30,000 quarts of relish in 2023.</li>
+                    <li>We sold more than 100,000 gallons of chili in 2023.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Merch Store section -->
+<section id="merch" class="py-5" style="background-color: #ffffff;">
+    <div class="container px-4">
+        <h2 class="section-title">Merch Store</h2>
+
+        <p class="lead text-center mb-4">Rep your favorite diner! Shirts, hats, mugs, and more.</p>
+
+        <!-- Merch Carousel -->
+        <div id="merchCarousel" class="carousel slide mx-auto mb-3" data-bs-ride="carousel" style="max-width:500px;">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/merch1.jpeg" class="d-block w-100 rounded" alt="Merch 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch2.jpeg" class="d-block w-100 rounded" alt="Merch 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch3.jpeg" class="d-block w-100 rounded" alt="Merch 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch4.jpeg" class="d-block w-100 rounded" alt="Merch 4">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch5.jpeg" class="d-block w-100 rounded" alt="Merch 5">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch6.jpeg" class="d-block w-100 rounded" alt="Merch 6">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch7.jpeg" class="d-block w-100 rounded" alt="Merch 7">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch8.jpeg" class="d-block w-100 rounded" alt="Merch 8">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch9.jpeg" class="d-block w-100 rounded" alt="Merch 9">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/merch10.jpeg" class="d-block w-100 rounded" alt="Merch 10">
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#merchCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#merchCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators mt-2">
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="5"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="6"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="7"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="8"></button>
+                <button type="button" data-bs-target="#merchCarousel" data-bs-slide-to="9"></button>
+            </div>
+        </div>
+
+        <!-- Buy Now Button -->
+        <div class="text-center mt-4">
+            <a href="https://shop.texasinn.com/collections/all" class="btn order-btn">Buy Now!</a>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Us Section -->
+<section id="contact" class="py-5" style="background-color: #EBEBEB;">
+    <div class="container px-4">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="lead text-center mb-4">
+            Send us a message and we’ll get back to you as soon as possible. You can also reach us by phone at:
+        </p>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-6">
+                <!-- Contact Form -->
+                <form class="form-grid">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <!-- Phone Info -->
+                <h4 class="fw-bold">Phone Numbers</h4>
+                <ul class="list-unstyled">
+                    <li><strong>Lynchburg:</strong> (434) 846-3823</li>
+                    <li><strong>Cornerstone:</strong> (434) 534-3144</li>
+                    <li><strong>Harrisonburg:</strong> (540) 434-1950</li>
+                    <li><strong>Richmond:</strong> (804) 358-2239</li>
+                </ul>
+                <p class="mt-3">Looking forward to hearing from you!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark">
+        <div class="container px-4">
+            <p class="m-0 text-center text-white">Copyright &copy; Texas Inn 2025</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Modal JS -->
+    <script>
+        const modal = document.getElementById("cateringModal");
+        const openBtn = document.getElementById("openModalBtn");
+        const closeBtn = document.getElementById("closeModalBtn");
+
+        openBtn.addEventListener("click", () => modal.style.display = "flex");
+        closeBtn.addEventListener("click", () => modal.style.display = "none");
+
+        window.addEventListener("click", (e) => {
+            if (e.target === modal) modal.style.display = "none";
+        });
+    </script>
+
+</body>
+</html>
